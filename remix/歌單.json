@@ -1,0 +1,1517 @@
+[
+ {
+  "id": "s01",
+  "title": "擱淺",
+  "artist": "周杰倫",
+  "mode": "nextline",
+  "points": 1,
+  "answer": "我原諒不了我 就請妳當作我已不在",
+  "options": [
+   "我捨不得放手 只希望妳能回過頭來",
+   "我裝作不在乎 卻又忍不住偷偷期待",
+   "我原諒不了我 就請妳當作我已不在",
+   "我買單了全部 卻換來一句謝謝招待"
+  ],
+  "correct": 2,
+  "stopAt": 24.25,
+  "lines": [
+   {
+    "text": "",
+    "start": 8.8,
+    "end": 11.5
+   },
+   {
+    "text": "",
+    "start": 11.5,
+    "end": 15.95
+   },
+   {
+    "text": "我只能永遠讀著對白",
+    "start": 15.95,
+    "end": 20.5
+   },
+   {
+    "text": "讀著我給妳的傷害",
+    "start": 20.5,
+    "end": 24.25
+   }
+  ],
+  "clues": [
+   {
+    "type": "audio",
+    "file": "remix/v2/s01_song.mp3",
+    "start": 8.7,
+    "end": 24.25
+   },
+   {
+    "type": "chars",
+    "chars": [
+     0,
+     3,
+     7,
+     10,
+     13
+    ]
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "reveal": {
+   "file": "remix/v2/s01_song.mp3",
+   "start": 19.75,
+   "end": 29.9,
+   "lines": [
+    {
+     "text": "",
+     "start": 8.8,
+     "end": 11.5
+    },
+    {
+     "text": "",
+     "start": 11.5,
+     "end": 15.95
+    },
+    {
+     "text": "我只能永遠讀著對白",
+     "start": 15.95,
+     "end": 20.5
+    },
+    {
+     "text": "讀著我給妳的傷害",
+     "start": 20.5,
+     "end": 24.25
+    },
+    {
+     "text": "我原諒不了我",
+     "start": 24.45,
+     "end": 27.1
+    },
+    {
+     "text": "就請妳當作我已不在",
+     "start": 27.1,
+     "end": 29.9
+    }
+   ]
+  }
+ },
+ {
+  "id": "s02",
+  "title": "若無你我欲去佗位",
+  "artist": "黃奇斌",
+  "mode": "nextline",
+  "points": 1,
+  "answer": "我也曾想過去找你",
+  "options": [
+   "我也曾想過去找你",
+   "我愛你毋但彼當時",
+   "我等你已經幾若年",
+   "我加班加到半暝時"
+  ],
+  "correct": 0,
+  "stopAt": 5.7,
+  "lines": [
+   {
+    "text": "若無你我欲去佗位",
+    "start": 2.0,
+    "end": 5.7
+   }
+  ],
+  "clues": [
+   {
+    "type": "audio",
+    "file": "remix/v2/s02_song.mp3",
+    "start": 0,
+    "end": 5.7
+   },
+   {
+    "type": "chars",
+    "chars": [
+     0,
+     3,
+     6
+    ]
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "reveal": {
+   "file": "remix/v2/s02_song.mp3",
+   "start": 0,
+   "end": 24.4,
+   "lines": [
+    {
+     "text": "若無你我欲去佗位",
+     "start": 2.0,
+     "end": 5.7
+    },
+    {
+     "text": "我也曾想過去找你",
+     "start": 8.4,
+     "end": 13.8
+    },
+    {
+     "text": "",
+     "start": 13.8,
+     "end": 21.4
+    },
+    {
+     "text": "",
+     "start": 21.4,
+     "end": 24.4
+    }
+   ]
+  }
+ },
+ {
+  "id": "s03",
+  "title": "任性",
+  "artist": "五月天",
+  "mode": "nextline",
+  "points": 2,
+  "answer": "所有風雨都會是人生風景",
+  "options": [
+   "所有加班都會是人生經歷",
+   "所有眼淚都會是我的證明",
+   "所有遺憾都會是成長印記",
+   "所有風雨都會是人生風景"
+  ],
+  "correct": 3,
+  "stopAt": 11.68,
+  "lines": [
+   {
+    "text": "",
+    "start": 0,
+    "end": 8.3
+   },
+   {
+    "text": "總有一天這一切變成回憶",
+    "start": 8.3,
+    "end": 11.68
+   }
+  ],
+  "clues": [
+   {
+    "type": "audio",
+    "file": "remix/v2/s03_song.mp3",
+    "start": 0,
+    "end": 11.68
+   },
+   {
+    "type": "chars",
+    "chars": [
+     0,
+     3,
+     6,
+     9
+    ]
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "reveal": {
+   "file": "remix/v2/s03_song.mp3",
+   "start": 7.18,
+   "end": 29.9,
+   "lines": [
+    {
+     "text": "",
+     "start": 0,
+     "end": 8.3
+    },
+    {
+     "text": "總有一天這一切變成回憶",
+     "start": 8.3,
+     "end": 11.68
+    },
+    {
+     "text": "所有風雨都會是人生風景",
+     "start": 11.75,
+     "end": 15.3
+    },
+    {
+     "text": "",
+     "start": 15.3,
+     "end": 29.9
+    }
+   ]
+  }
+ },
+ {
+  "id": "s04",
+  "title": "告白氣球",
+  "artist": "周杰倫",
+  "mode": "guest",
+  "points": 1,
+  "answer": "告白氣球",
+  "options": [
+   "晴天",
+   "告白氣球",
+   "七里香",
+   "等你下課"
+  ],
+  "correct": 1,
+  "clues": [
+   {
+    "type": "audio",
+    "file": "remix/v2/s04_cat.mp3",
+    "start": 0,
+    "end": 16.51,
+    "performer": "cat",
+    "name": "貓咪",
+    "icon": "🐱"
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s04_suona.mp3",
+    "start": 0,
+    "end": 16.51,
+    "performer": "suona",
+    "name": "嗩吶阿伯",
+    "icon": "👴🎺"
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "spare": [
+   {
+    "type": "audio",
+    "file": "remix/v2/s04_goat.mp3",
+    "start": 0,
+    "end": 16.51,
+    "performer": "goat",
+    "name": "山羊",
+    "icon": "🐐"
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s04_fart.mp3",
+    "start": 0,
+    "end": 16.51,
+    "performer": "fart",
+    "name": "放屁王",
+    "icon": "💨🍑"
+   }
+  ],
+  "reveal": {
+   "file": "remix/v2/s04_song.mp3",
+   "start": 13.37,
+   "end": 29.9
+  }
+ },
+ {
+  "id": "s05",
+  "title": "跳樓機",
+  "artist": "LBI利比",
+  "mode": "guest",
+  "points": 1,
+  "answer": "跳樓機",
+  "options": [
+   "大眠",
+   "星期五晚上",
+   "若月亮沒來",
+   "跳樓機"
+  ],
+  "correct": 3,
+  "clues": [
+   {
+    "type": "audio",
+    "file": "remix/v2/s05_suona.mp3",
+    "start": 0,
+    "end": 19.44,
+    "performer": "suona",
+    "name": "嗩吶阿伯",
+    "icon": "👴🎺"
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s05_cat.mp3",
+    "start": 0,
+    "end": 19.44,
+    "performer": "cat",
+    "name": "貓咪",
+    "icon": "🐱"
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "spare": [
+   {
+    "type": "audio",
+    "file": "remix/v2/s05_goat.mp3",
+    "start": 0,
+    "end": 19.44,
+    "performer": "goat",
+    "name": "山羊",
+    "icon": "🐐"
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s05_fart.mp3",
+    "start": 0,
+    "end": 19.44,
+    "performer": "fart",
+    "name": "放屁王",
+    "icon": "💨🍑"
+   }
+  ],
+  "reveal": {
+   "file": "remix/v2/s05_song.mp3",
+   "start": 0,
+   "end": 29.9
+  }
+ },
+ {
+  "id": "s06",
+  "title": "披星戴月的想你",
+  "artist": "告五人",
+  "mode": "guest",
+  "points": 1,
+  "answer": "披星戴月的想你",
+  "options": [
+   "披星戴月的想你",
+   "愛人錯過",
+   "在這座城市遺失了你",
+   "好不容易"
+  ],
+  "correct": 0,
+  "clues": [
+   {
+    "type": "audio",
+    "file": "remix/v2/s06_cat.mp3",
+    "start": 0,
+    "end": 18.86,
+    "performer": "cat",
+    "name": "貓咪",
+    "icon": "🐱"
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s06_suona.mp3",
+    "start": 0,
+    "end": 18.86,
+    "performer": "suona",
+    "name": "嗩吶阿伯",
+    "icon": "👴🎺"
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "spare": [
+   {
+    "type": "audio",
+    "file": "remix/v2/s06_goat.mp3",
+    "start": 0,
+    "end": 18.86,
+    "performer": "goat",
+    "name": "山羊",
+    "icon": "🐐"
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s06_fart.mp3",
+    "start": 0,
+    "end": 18.86,
+    "performer": "fart",
+    "name": "放屁王",
+    "icon": "💨🍑"
+   }
+  ],
+  "reveal": {
+   "file": "remix/v2/s06_song.mp3",
+   "start": 5.77,
+   "end": 29.9
+  }
+ },
+ {
+  "id": "s07",
+  "title": "離開的一路上",
+  "artist": "理想混蛋",
+  "mode": "guest",
+  "points": 2,
+  "answer": "離開的一路上",
+  "options": [
+   "不是因為天氣晴朗才愛你",
+   "行星",
+   "離開的一路上",
+   "愚者"
+  ],
+  "correct": 2,
+  "clues": [
+   {
+    "type": "audio",
+    "file": "remix/v2/s07_suona.mp3",
+    "start": 0,
+    "end": 20.07,
+    "performer": "suona",
+    "name": "嗩吶阿伯",
+    "icon": "👴🎺"
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s07_cat.mp3",
+    "start": 0,
+    "end": 20.07,
+    "performer": "cat",
+    "name": "貓咪",
+    "icon": "🐱"
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "spare": [
+   {
+    "type": "audio",
+    "file": "remix/v2/s07_goat.mp3",
+    "start": 0,
+    "end": 20.07,
+    "performer": "goat",
+    "name": "山羊",
+    "icon": "🐐"
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s07_fart.mp3",
+    "start": 0,
+    "end": 20.07,
+    "performer": "fart",
+    "name": "放屁王",
+    "icon": "💨🍑"
+   }
+  ],
+  "reveal": {
+   "file": "remix/v2/s07_song.mp3",
+   "start": 9.9,
+   "end": 29.9
+  }
+ },
+ {
+  "id": "s08",
+  "title": "愛你",
+  "artist": "王心凌",
+  "mode": "read",
+  "points": 1,
+  "answer": "愛你",
+  "options": [
+   "睫毛彎彎",
+   "愛你",
+   "心電心",
+   "當你"
+  ],
+  "correct": 1,
+  "clues": [
+   {
+    "type": "audio",
+    "file": "remix/v2/s08_sport.mp3",
+    "start": 0,
+    "end": 13.46,
+    "performer": "sport",
+    "name": "激動球評",
+    "icon": "🎙️⚽",
+    "lines": [
+     {
+      "text": "如果你突然打了一個噴嚏，那一定就是我在想你",
+      "start": 1.25,
+      "end": 4.28
+     },
+     {
+      "text": "如果半夜被手機吵醒，啊那是因為我關心",
+      "start": 4.28,
+      "end": 6.96
+     },
+     {
+      "text": "常常想，你說的話是不是別有用心，明明很想相信，卻又忍不住懷疑",
+      "start": 6.96,
+      "end": 12.46
+     }
+    ]
+   },
+   {
+    "type": "singer"
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "spare": [
+   {
+    "type": "audio",
+    "file": "remix/v2/s08_aunt.mp3",
+    "start": 0,
+    "end": 19.52,
+    "performer": "aunt",
+    "name": "東北大姊",
+    "icon": "💁‍♀️📢",
+    "lines": [
+     {
+      "text": "如果你突然打了一個噴嚏，那一定就是我在想你",
+      "start": 1.85,
+      "end": 6.82
+     },
+     {
+      "text": "如果半夜被手機吵醒，啊那是因為我關心",
+      "start": 6.82,
+      "end": 11.13
+     },
+     {
+      "text": "常常想，你說的話是不是別有用心，明明很想相信，卻又忍不住懷疑",
+      "start": 11.13,
+      "end": 18.52
+     }
+    ]
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s08_kid.mp3",
+    "start": 0,
+    "end": 16.27,
+    "performer": "kid",
+    "name": "卡通小孩",
+    "icon": "👦🍭",
+    "lines": [
+     {
+      "text": "如果你突然打了一個噴嚏，那一定就是我在想你",
+      "start": 1.13,
+      "end": 5.2
+     },
+     {
+      "text": "如果半夜被手機吵醒，啊那是因為我關心",
+      "start": 5.2,
+      "end": 9.01
+     },
+     {
+      "text": "常常想，你說的話是不是別有用心，明明很想相信，卻又忍不住懷疑",
+      "start": 9.01,
+      "end": 15.27
+     }
+    ]
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s08_news.mp3",
+    "start": 0,
+    "end": 14.35,
+    "performer": "news",
+    "name": "新聞主播",
+    "icon": "👔📺",
+    "lines": [
+     {
+      "text": "如果你突然打了一個噴嚏，那一定就是我在想你",
+      "start": 1.38,
+      "end": 5.06
+     },
+     {
+      "text": "如果半夜被手機吵醒，啊那是因為我關心",
+      "start": 5.06,
+      "end": 8.36
+     },
+     {
+      "text": "常常想，你說的話是不是別有用心，明明很想相信，卻又忍不住懷疑",
+      "start": 8.36,
+      "end": 13.35
+     }
+    ]
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s08_alien.mp3",
+    "start": 0,
+    "end": 20.28,
+    "performer": "alien",
+    "name": "外國人學中文",
+    "icon": "🧳🗽",
+    "lines": [
+     {
+      "text": "如果你突然打了一個噴嚏，那一定就是我在想你",
+      "start": 1.15,
+      "end": 6.31
+     },
+     {
+      "text": "如果半夜被手機吵醒，啊那是因為我關心",
+      "start": 6.31,
+      "end": 11.24
+     },
+     {
+      "text": "常常想，你說的話是不是別有用心，明明很想相信，卻又忍不住懷疑",
+      "start": 11.24,
+      "end": 19.28
+     }
+    ]
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s08_monk.mp3",
+    "start": 0,
+    "end": 21.01,
+    "performer": "monk",
+    "name": "佛祖念經",
+    "icon": "🙏",
+    "lines": [
+     {
+      "text": "如果你突然打了一個噴嚏，那一定就是我在想你",
+      "start": 1.8,
+      "end": 6.6
+     },
+     {
+      "text": "如果半夜被手機吵醒，啊那是因為我關心",
+      "start": 6.6,
+      "end": 10.88
+     },
+     {
+      "text": "常常想，你說的話是不是別有用心，明明很想相信，卻又忍不住懷疑",
+      "start": 10.88,
+      "end": 20.01
+     }
+    ]
+   }
+  ],
+  "reveal": {
+   "file": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/82/4d/9d824db9-ec9d-536b-6a71-a4ccd84f17c2/mzaf_10697347728632727496.plus.aac.p.m4a",
+   "online": true,
+   "start": 14,
+   "end": 29.5
+  }
+ },
+ {
+  "id": "s09",
+  "title": "舞孃",
+  "artist": "JOLIN蔡依林",
+  "mode": "read",
+  "points": 1,
+  "answer": "舞孃",
+  "options": [
+   "舞孃",
+   "日不落",
+   "大藝術家",
+   "Play 我呸"
+  ],
+  "correct": 0,
+  "clues": [
+   {
+    "type": "audio",
+    "file": "remix/v2/s09_aunt.mp3",
+    "start": 0,
+    "end": 22.43,
+    "performer": "aunt",
+    "name": "東北大姊",
+    "icon": "💁‍♀️📢",
+    "lines": [
+     {
+      "text": "月光放肆在染色的窗邊，塵煙魔幻所有視覺",
+      "start": 1.85,
+      "end": 6.49
+     },
+     {
+      "text": "再一杯那古老神秘恆河水，我鑲在額頭的貓眼，揭開了慶典",
+      "start": 6.49,
+      "end": 12.15
+     },
+     {
+      "text": "旋轉、跳躍、我閉著眼",
+      "start": 12.15,
+      "end": 15.07
+     },
+     {
+      "text": "塵煙看不見，你沉醉了沒",
+      "start": 15.07,
+      "end": 17.67
+     },
+     {
+      "text": "白雪、夏夜、我不停歇",
+      "start": 17.67,
+      "end": 21.43
+     }
+    ]
+   },
+   {
+    "type": "singer"
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "spare": [
+   {
+    "type": "audio",
+    "file": "remix/v2/s09_sport.mp3",
+    "start": 0,
+    "end": 16.25,
+    "performer": "sport",
+    "name": "激動球評",
+    "icon": "🎙️⚽",
+    "lines": [
+     {
+      "text": "月光放肆在染色的窗邊，塵煙魔幻所有視覺",
+      "start": 1.25,
+      "end": 4.48
+     },
+     {
+      "text": "再一杯那古老神秘恆河水，我鑲在額頭的貓眼，揭開了慶典",
+      "start": 4.48,
+      "end": 8.66
+     },
+     {
+      "text": "旋轉、跳躍、我閉著眼",
+      "start": 8.66,
+      "end": 10.54
+     },
+     {
+      "text": "塵煙看不見，你沉醉了沒",
+      "start": 10.54,
+      "end": 12.44
+     },
+     {
+      "text": "白雪、夏夜、我不停歇",
+      "start": 12.44,
+      "end": 15.25
+     }
+    ]
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s09_kid.mp3",
+    "start": 0,
+    "end": 19.18,
+    "performer": "kid",
+    "name": "卡通小孩",
+    "icon": "👦🍭",
+    "lines": [
+     {
+      "text": "月光放肆在染色的窗邊，塵煙魔幻所有視覺",
+      "start": 1.13,
+      "end": 5.28
+     },
+     {
+      "text": "再一杯那古老神秘恆河水，我鑲在額頭的貓眼，揭開了慶典",
+      "start": 5.28,
+      "end": 10.45
+     },
+     {
+      "text": "旋轉、跳躍、我閉著眼",
+      "start": 10.45,
+      "end": 13.18
+     },
+     {
+      "text": "塵煙看不見，你沉醉了沒",
+      "start": 13.18,
+      "end": 15.58
+     },
+     {
+      "text": "白雪、夏夜、我不停歇",
+      "start": 15.58,
+      "end": 18.18
+     }
+    ]
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s09_news.mp3",
+    "start": 0,
+    "end": 17.26,
+    "performer": "news",
+    "name": "新聞主播",
+    "icon": "👔📺",
+    "lines": [
+     {
+      "text": "月光放肆在染色的窗邊，塵煙魔幻所有視覺",
+      "start": 1.38,
+      "end": 5.03
+     },
+     {
+      "text": "再一杯那古老神秘恆河水，我鑲在額頭的貓眼，揭開了慶典",
+      "start": 5.03,
+      "end": 9.83
+     },
+     {
+      "text": "旋轉、跳躍、我閉著眼",
+      "start": 9.83,
+      "end": 12.04
+     },
+     {
+      "text": "塵煙看不見，你沉醉了沒",
+      "start": 12.04,
+      "end": 14.27
+     },
+     {
+      "text": "白雪、夏夜、我不停歇",
+      "start": 14.27,
+      "end": 16.26
+     }
+    ]
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s09_alien.mp3",
+    "start": 0,
+    "end": 24.98,
+    "performer": "alien",
+    "name": "外國人學中文",
+    "icon": "🧳🗽",
+    "lines": [
+     {
+      "text": "月光放肆在染色的窗邊，塵煙魔幻所有視覺",
+      "start": 1.15,
+      "end": 6.66
+     },
+     {
+      "text": "再一杯那古老神秘恆河水，我鑲在額頭的貓眼，揭開了慶典",
+      "start": 6.66,
+      "end": 13.67
+     },
+     {
+      "text": "旋轉、跳躍、我閉著眼",
+      "start": 13.67,
+      "end": 17.31
+     },
+     {
+      "text": "塵煙看不見，你沉醉了沒",
+      "start": 17.31,
+      "end": 20.68
+     },
+     {
+      "text": "白雪、夏夜、我不停歇",
+      "start": 20.68,
+      "end": 23.98
+     }
+    ]
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s09_monk.mp3",
+    "start": 0,
+    "end": 25.61,
+    "performer": "monk",
+    "name": "佛祖念經",
+    "icon": "🙏",
+    "lines": [
+     {
+      "text": "月光放肆在染色的窗邊，塵煙魔幻所有視覺",
+      "start": 1.8,
+      "end": 6.95
+     },
+     {
+      "text": "再一杯那古老神秘恆河水，我鑲在額頭的貓眼，揭開了慶典",
+      "start": 6.95,
+      "end": 13.48
+     },
+     {
+      "text": "旋轉、跳躍、我閉著眼",
+      "start": 13.48,
+      "end": 16.38
+     },
+     {
+      "text": "塵煙看不見，你沉醉了沒",
+      "start": 16.38,
+      "end": 19.44
+     },
+     {
+      "text": "白雪、夏夜、我不停歇",
+      "start": 19.44,
+      "end": 24.61
+     }
+    ]
+   }
+  ],
+  "reveal": {
+   "file": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/bc/b9/cabcb9e6-3d11-5b74-5698-420db485070c/mzaf_14212037994139512200.plus.aac.p.m4a",
+   "online": true,
+   "start": 15,
+   "end": 29.5
+  }
+ },
+ {
+  "id": "s10",
+  "title": "我還年輕 我還年輕",
+  "artist": "老王樂隊",
+  "mode": "read",
+  "points": 2,
+  "answer": "我還年輕 我還年輕",
+  "options": [
+   "安九",
+   "披星戴月的想你",
+   "浪流連",
+   "我還年輕 我還年輕"
+  ],
+  "correct": 3,
+  "clues": [
+   {
+    "type": "audio",
+    "file": "remix/v2/s10_monk.mp3",
+    "start": 0,
+    "end": 19.97,
+    "performer": "monk",
+    "name": "佛祖念經",
+    "icon": "🙏",
+    "lines": [
+     {
+      "text": "在這個充滿煩惱的時代，我們需要多一點關懷",
+      "start": 1.8,
+      "end": 6.79
+     },
+     {
+      "text": "給我一瓶酒，再給我一支菸，說走就走，我有的是時間",
+      "start": 6.79,
+      "end": 12.25
+     },
+     {
+      "text": "我不想在未來的日子裡，獨自哭著無法往前",
+      "start": 12.25,
+      "end": 18.97
+     }
+    ]
+   },
+   {
+    "type": "singer"
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "spare": [
+   {
+    "type": "audio",
+    "file": "remix/v2/s10_aunt.mp3",
+    "start": 0,
+    "end": 17.56,
+    "performer": "aunt",
+    "name": "東北大姊",
+    "icon": "💁‍♀️📢",
+    "lines": [
+     {
+      "text": "在這個充滿煩惱的時代，我們需要多一點關懷",
+      "start": 1.85,
+      "end": 6.22
+     },
+     {
+      "text": "給我一瓶酒，再給我一支菸，說走就走，我有的是時間",
+      "start": 6.22,
+      "end": 11.49
+     },
+     {
+      "text": "我不想在未來的日子裡，獨自哭著無法往前",
+      "start": 11.49,
+      "end": 16.56
+     }
+    ]
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s10_sport.mp3",
+    "start": 0,
+    "end": 12.95,
+    "performer": "sport",
+    "name": "激動球評",
+    "icon": "🎙️⚽",
+    "lines": [
+     {
+      "text": "在這個充滿煩惱的時代，我們需要多一點關懷",
+      "start": 1.25,
+      "end": 4.35
+     },
+     {
+      "text": "給我一瓶酒，再給我一支菸，說走就走，我有的是時間",
+      "start": 4.35,
+      "end": 7.88
+     },
+     {
+      "text": "我不想在未來的日子裡，獨自哭著無法往前",
+      "start": 7.88,
+      "end": 11.95
+     }
+    ]
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s10_kid.mp3",
+    "start": 0,
+    "end": 14.63,
+    "performer": "kid",
+    "name": "卡通小孩",
+    "icon": "👦🍭",
+    "lines": [
+     {
+      "text": "在這個充滿煩惱的時代，我們需要多一點關懷",
+      "start": 1.13,
+      "end": 4.88
+     },
+     {
+      "text": "給我一瓶酒，再給我一支菸，說走就走，我有的是時間",
+      "start": 4.88,
+      "end": 9.75
+     },
+     {
+      "text": "我不想在未來的日子裡，獨自哭著無法往前",
+      "start": 9.75,
+      "end": 13.63
+     }
+    ]
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s10_news.mp3",
+    "start": 0,
+    "end": 13.46,
+    "performer": "news",
+    "name": "新聞主播",
+    "icon": "👔📺",
+    "lines": [
+     {
+      "text": "在這個充滿煩惱的時代，我們需要多一點關懷",
+      "start": 1.38,
+      "end": 4.76
+     },
+     {
+      "text": "給我一瓶酒，再給我一支菸，說走就走，我有的是時間",
+      "start": 4.76,
+      "end": 8.93
+     },
+     {
+      "text": "我不想在未來的日子裡，獨自哭著無法往前",
+      "start": 8.93,
+      "end": 12.46
+     }
+    ]
+   },
+   {
+    "type": "audio",
+    "file": "remix/v2/s10_alien.mp3",
+    "start": 0,
+    "end": 18.62,
+    "performer": "alien",
+    "name": "外國人學中文",
+    "icon": "🧳🗽",
+    "lines": [
+     {
+      "text": "在這個充滿煩惱的時代，我們需要多一點關懷",
+      "start": 1.15,
+      "end": 6.36
+     },
+     {
+      "text": "給我一瓶酒，再給我一支菸，說走就走，我有的是時間",
+      "start": 6.36,
+      "end": 12.72
+     },
+     {
+      "text": "我不想在未來的日子裡，獨自哭著無法往前",
+      "start": 12.72,
+      "end": 17.62
+     }
+    ]
+   }
+  ],
+  "reveal": {
+   "file": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/5b/b5/155bb550-1b04-91ee-caa9-c31989a5990c/mzaf_14154289537108168810.plus.aac.p.m4a",
+   "online": true,
+   "start": 12,
+   "end": 29.5
+  }
+ },
+ {
+  "id": "s11",
+  "title": "太陽與地球",
+  "artist": "盧廣仲",
+  "mode": "emoji",
+  "points": 1,
+  "answer": "太陽與地球",
+  "options": [
+   "光年之外",
+   "太陽與地球",
+   "行星",
+   "星空"
+  ],
+  "correct": 1,
+  "clues": [
+   {
+    "type": "emoji",
+    "emojis": [
+     "🧍‍♂️",
+     "🌌",
+     "🌌",
+     "🌌",
+     "🧍‍♀️"
+    ]
+   },
+   {
+    "type": "emoji",
+    "emojis": [
+     "☀️",
+     "➕",
+     "🌏"
+    ]
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "reveal": {
+   "file": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/39/cd/4c39cdc5-c7c7-2859-6d62-57df888a042a/mzaf_14173839558323177399.plus.aac.p.m4a",
+   "online": true,
+   "start": 12,
+   "end": 29.5
+  }
+ },
+ {
+  "id": "s12",
+  "title": "想和你看五月的晚霞",
+  "artist": "陳華",
+  "mode": "emoji",
+  "points": 1,
+  "answer": "想和你看五月的晚霞",
+  "options": [
+   "左邊的人",
+   "如果可以",
+   "想和你看五月的晚霞",
+   "我們不像我們"
+  ],
+  "correct": 2,
+  "clues": [
+   {
+    "type": "emoji",
+    "emojis": [
+     "👩‍❤️‍👨",
+     "🪑",
+     "🌇",
+     "✨",
+     "🌃"
+    ]
+   },
+   {
+    "type": "emoji",
+    "emojis": [
+     "👀",
+     "5️⃣",
+     "🌙",
+     "🌅"
+    ]
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "reveal": {
+   "file": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/dc/c2/20dcc288-cce6-a6bd-4c7d-249d8059d3bd/mzaf_4333107052588452369.plus.aac.p.m4a",
+   "online": true,
+   "start": 12,
+   "end": 29.5
+  }
+ },
+ {
+  "id": "s13",
+  "title": "手機錢包鑰匙菸",
+  "artist": "美秀集團 feat. 盧廣仲",
+  "mode": "emoji",
+  "points": 1,
+  "answer": "手機錢包鑰匙菸",
+  "options": [
+   "手機錢包鑰匙菸",
+   "捲菸",
+   "擋一根",
+   "我要你愛"
+  ],
+  "correct": 0,
+  "clues": [
+   {
+    "type": "emoji",
+    "emojis": [
+     "🚪",
+     "🏃",
+     "🤔",
+     "🔁",
+     "🏠",
+     "🔍"
+    ]
+   },
+   {
+    "type": "emoji",
+    "emojis": [
+     "📱",
+     "👛",
+     "🔑",
+     "🚬"
+    ]
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "reveal": {
+   "file": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/ec/27/c0ec274a-54be-c648-08dc-b63e0f2d2687/mzaf_17846924096290995528.plus.aac.p.m4a",
+   "online": true,
+   "start": 12,
+   "end": 29.5
+  }
+ },
+ {
+  "id": "s14",
+  "title": "APT.",
+  "artist": "ROSÉ & Bruno Mars",
+  "mode": "emoji",
+  "points": 1,
+  "answer": "APT.",
+  "options": [
+   "Die With A Smile",
+   "Super Shy",
+   "Espresso",
+   "APT."
+  ],
+  "correct": 3,
+  "clues": [
+   {
+    "type": "emoji",
+    "emojis": [
+     "🙌",
+     "🙌",
+     "🙌",
+     "🏢",
+     "🍻"
+    ]
+   },
+   {
+    "type": "emoji",
+    "emojis": [
+     "🅰️",
+     "🅿️",
+     "✝️"
+    ]
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "reveal": {
+   "file": "remix/v2/s14_song.mp3",
+   "start": 3.3,
+   "end": 29.9
+  }
+ },
+ {
+  "id": "s15",
+  "title": "派對動物",
+  "artist": "五月天",
+  "mode": "emoji",
+  "points": 1,
+  "answer": "派對動物",
+  "options": [
+   "傷心的人別聽慢歌",
+   "派對動物",
+   "離開地球表面",
+   "倔強"
+  ],
+  "correct": 1,
+  "clues": [
+   {
+    "type": "emoji",
+    "emojis": [
+     "🌃",
+     "🕺",
+     "🤪",
+     "🍻",
+     "🔊"
+    ]
+   },
+   {
+    "type": "emoji",
+    "emojis": [
+     "🎉",
+     "🦁",
+     "🐵",
+     "🐷"
+    ]
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "reveal": {
+   "file": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/c3/8f/34c38f00-ce4d-2c53-9b33-37805a623faf/mzaf_16070079516222580775.plus.aac.p.m4a",
+   "online": true,
+   "start": 10,
+   "end": 29.5
+  }
+ },
+ {
+  "id": "s16",
+  "title": "像晴天像雨天",
+  "artist": "汪蘇瀧",
+  "mode": "emoji",
+  "points": 2,
+  "answer": "像晴天像雨天",
+  "options": [
+   "有點甜",
+   "年輪",
+   "像晴天像雨天",
+   "不分手的戀愛"
+  ],
+  "correct": 2,
+  "clues": [
+   {
+    "type": "emoji",
+    "emojis": [
+     "🙂",
+     "😢",
+     "🙂",
+     "😢",
+     "❓"
+    ]
+   },
+   {
+    "type": "emoji",
+    "emojis": [
+     "👯",
+     "☀️",
+     "👯",
+     "🌧️"
+    ]
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "reveal": {
+   "file": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/df/2e/b6df2e34-7194-c902-4a44-2713d69da13d/mzaf_764307075275560961.plus.aac.p.m4a",
+   "online": true,
+   "start": 12,
+   "end": 29.5
+  }
+ },
+ {
+  "id": "s17",
+  "title": "幾分之幾",
+  "artist": "盧廣仲",
+  "mode": "emoji",
+  "points": 2,
+  "answer": "幾分之幾",
+  "options": [
+   "刻在我心底的名字",
+   "魚仔",
+   "大人中",
+   "幾分之幾"
+  ],
+  "correct": 3,
+  "clues": [
+   {
+    "type": "emoji",
+    "emojis": [
+     "👫",
+     "💔",
+     "🧩",
+     "❓"
+    ]
+   },
+   {
+    "type": "emoji",
+    "emojis": [
+     "❓",
+     "➗",
+     "❓"
+    ]
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "reveal": {
+   "file": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/ff/4c/90ff4ce2-fec8-f28b-cffc-64a9b483b24f/mzaf_17367706297350017430.plus.aac.p.m4a",
+   "online": true,
+   "start": 12,
+   "end": 29.5
+  }
+ },
+ {
+  "id": "s18",
+  "title": "能不能和我留在台北(陪我幾天)",
+  "artist": "icyball 冰球樂團",
+  "mode": "emoji",
+  "points": 2,
+  "answer": "能不能和我留在台北(陪我幾天)",
+  "options": [
+   "搖啊搖",
+   "能不能和我留在台北(陪我幾天)",
+   "醉後喜歡我",
+   "斯文巨獸"
+  ],
+  "correct": 1,
+  "clues": [
+   {
+    "type": "emoji",
+    "emojis": [
+     "🥺",
+     "👫",
+     "🧳",
+     "🚫",
+     "🚄"
+    ]
+   },
+   {
+    "type": "emoji",
+    "emojis": [
+     "🙋‍♂️",
+     "➕",
+     "🙋‍♀️",
+     "📍",
+     "🏙️",
+     "🧋"
+    ]
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "reveal": {
+   "file": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/90/87/c490874c-6431-1915-7a32-34fa4b781beb/mzaf_8666167803227119187.plus.aac.p.m4a",
+   "online": true,
+   "start": 12,
+   "end": 29.5
+  }
+ },
+ {
+  "id": "s19",
+  "title": "日不落",
+  "artist": "JOLIN蔡依林",
+  "mode": "emoji",
+  "points": 2,
+  "answer": "日不落",
+  "options": [
+   "日不落",
+   "愛情三十六計",
+   "布拉格廣場",
+   "看我72變"
+  ],
+  "correct": 0,
+  "clues": [
+   {
+    "type": "emoji",
+    "emojis": [
+     "✈️",
+     "🏝️",
+     "💃",
+     "🌍",
+     "💕"
+    ]
+   },
+   {
+    "type": "emoji",
+    "emojis": [
+     "☀️",
+     "🚫",
+     "⬇️"
+    ]
+   },
+   {
+    "type": "options"
+   }
+  ],
+  "reveal": {
+   "file": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/38/62/283862bd-bf93-1865-2aec-172c1ac0ac4b/mzaf_3144956199985617812.plus.aac.p.m4a",
+   "online": true,
+   "start": 10,
+   "end": 29.5
+  }
+ }
+]
